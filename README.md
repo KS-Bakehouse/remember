@@ -41,7 +41,7 @@ Remember 是一款面向课堂学习的工具：在手机上查看课程、记�
 3. 让手机和电脑连接同一个可信局域网，在手机端输入连接码。
 4. 导入课表、选择课程录音，或打开已同步的笔记。
 
-安装包及版本说明见 [Releases](https://github.com/dmbzz/remember/releases)。Android 安装包使用与此前版本相同的签名；设备是否允许覆盖安装仍以实际安装结果为准。
+安装包及版本说明见 [Releases](https://github.com/KS-Bakehouse/remember/releases)。Android 安装包使用与此前版本相同的签名；设备是否允许覆盖安装仍以实际安装结果为准。
 
 ## 课堂转写生成笔记
 

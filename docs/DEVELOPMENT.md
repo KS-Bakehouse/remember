@@ -1,6 +1,6 @@
 # 开发与配置
 
-源码版本 0.1.37+38，包含 Flutter Windows/Android 客户端、Kotlin 原生录音/排期/组件/SAF 文件事务、Windows 原生通知/开机启动和 FastAPI 后端。内部包名、方法通道和存储身份仍使用历史名称，以兼容现有安装。
+当前源码版本 1.0.7+48（以 `app/pubspec.yaml` 为准），包含 Flutter Windows/Android 客户端、Kotlin 原生录音/排期/组件/SAF 文件事务、Windows 原生通知/开机启动和 FastAPI 后端。内部包名、方法通道和存储身份仍使用历史名称，以兼容现有安装。
 
 ## 本地启动
 
